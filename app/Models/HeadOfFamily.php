@@ -6,7 +6,6 @@ use App\Traits\UUID;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\SoftDeletes;
 
-
 class HeadOfFamily extends Model
 {
     use SoftDeletes, UUID;
@@ -28,5 +27,15 @@ class HeadOfFamily extends Model
     public function familyMembers()
     {
         return $this->hasMany(FamilyMember::class);
+    }
+
+    public function socialAssistanceRecipients()
+    {
+        return this->hasMany(SocialAssistanceRecipients::class);
+    }
+
+    public function eventParticipant()
+    {
+        return this->hasMany(EventParticipant::class);
     }
 }
