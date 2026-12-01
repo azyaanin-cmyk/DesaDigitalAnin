@@ -16,8 +16,7 @@ return new class extends Migration
 
             $table->uuid('profile_id');
             $table->foreign('profile_id')->references('id')->on('profiles');
-            
-
+            $table->string('image');
 
             $table->softDeletes();
             $table->timestamps();

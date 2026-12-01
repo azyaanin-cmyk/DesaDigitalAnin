@@ -19,4 +19,9 @@ class Profile extends Model
         'agricultural_area',
         'total_area'
     ];
+
+    public function profileImages()
+    {
+        return $this->hasMany(ProfileImage::class);
+    }
 }

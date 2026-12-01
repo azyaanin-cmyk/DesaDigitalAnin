@@ -15,7 +15,7 @@ class DevelopmentApplicant extends Model
         'user_id',
         'status'
     ];
-
+    
     public function development()
     {
         return this->belongsTo(Development::class);
