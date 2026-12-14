@@ -3,6 +3,12 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Repositories\UserRepositoryInterface;
+use App\Interfaces\UserRepositoryInterface;
+// Sesuaikan namespace ketiga class berikut
+use App\Helpers\ResponseHelper;
+use App\Http\Resources\UserResource;
+use App\Http\Resources\PaginateResource;
 
 class UserController extends Controller
 {
